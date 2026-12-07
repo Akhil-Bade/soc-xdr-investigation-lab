@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Test / coverage artefacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Generated databases and reports (regenerate with the CLI; samples stay in data/)
+data/*.db
+reports/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
