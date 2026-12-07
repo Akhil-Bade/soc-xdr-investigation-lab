@@ -8,7 +8,7 @@
 ## Steps
 
 ```bash
-git clone https://github.com/Akhil-Bade/soc-xdr-investigation-lab.git
+git clone https://github.com/Akhil-DSec/soc-xdr-investigation-lab.git
 cd soc-xdr-investigation-lab
 python -m venv .venv
 .venv/bin/pip install -r requirements.txt

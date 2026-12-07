@@ -20,7 +20,7 @@ It is not Cortex XDR, CrowdStrike or SentinelOne, and I don't claim
 experience with those products — the lab is the evidence of what I can
 do now, while I keep learning.
 
-GitHub: https://github.com/Akhil-Bade/soc-xdr-investigation-lab
+GitHub: https://github.com/Akhil-DSec/soc-xdr-investigation-lab
 
 #CyberSecurity #SOC #XDR #MITRE #Python #CareerChange
 
