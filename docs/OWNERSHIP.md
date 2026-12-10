@@ -1,6 +1,6 @@
 # Ownership
 
-I, Akhil Reddy Bade, built this project on 7 December 2026 as a portfolio
+I, Akhil Reddy, built this project on 7 December 2026 as a portfolio
 lab for my cybersecurity job search. I wrote the code with AI as a
 tutor / pair-programmer: I specified the design (the six detection
 rules, the triage state machine, the attack scenario, the playbooks),
